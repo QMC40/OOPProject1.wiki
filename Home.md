@@ -34,19 +34,19 @@ implement).
 <p/>
 I am expecting you to prepare:<br/>
 •  Documentation (A single unified document (Word or PDF), including 
-requirements document, diagrams, any other application specific 
-details you may need to include) <br/>
+ <pre class="tab4"> requirements document, diagrams, any other application specific 
+ <pre class="tab4"> details you may need to include) <br/>
 •  Implementation (Java project)<br/>
 Example projects:
 
-    A Java game which can demonstrate the use of classes, 
+    - A Java game which can demonstrate the use of classes, 
     	polymorphism, exception handling and various states within 
     	the application.      
-    A system for a library, pharmacy, store (like HEB, Walmart), 
+    - A system for a library, pharmacy, store (like HEB, Walmart), 
     	office, fitness center, etc. (Lots of possibilities here)
-    A management application for employees, courses, reservations, 
+    - A management application for employees, courses, reservations, 
     	rentals, etc.
-    Basically anything that is complex enough so you can create 
+    - Basically anything that is complex enough so you can create 
     	requirements/design documents  and you can demonstrate all 
     	the OOP concepts that we discussed. You are free to pick 
     	any complex project.
