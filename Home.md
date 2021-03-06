@@ -1,4 +1,5 @@
-Welcome to the OOPProject1 wiki!
+<H1>Welcome to the OOPProject1 wiki!<H1/>
+<p>
  Instructions
 You should be choosing the project that you are going to work on soon.
 If we think about the steps you should be dealing with, you have the 
@@ -9,7 +10,8 @@ application. This document should be understandable by anyone. You
 should be describing the application the way that we discussed in the 
 class; a document well enough so that we can analyze the uses of the 
 system.
-
+<p/>
+<p>
 Second phase is the design phase in which you actually design your 
 system by using UML diagrams, such as use case diagrams and class 
 diagrams (these two are required, others like activity diagrams will 
@@ -19,7 +21,8 @@ document you can use Word or PDF and it should be formal and detailed
 enough. The requirements document should be included as well. This 
 document serves as a documentation, so any details on how the 
 application is used should be included.
-
+<p/>
+<p>
 Last phase is the actual implementation of the project. It is a good 
 idea to divide these tasks between yourselves and try to deal with 
 different parts of the system.
@@ -28,7 +31,7 @@ collaborate. I will be tracking your contribution to the project and
 will grade you individually accordingly. Make sure to show how you 
 contribute, post as much as possible (actual content as you design & 
 implement). 
-
+<p/>
 I am expecting you to prepare:
 •  Documentation (A single unified document (Word or PDF), including 
 requirements document, diagrams, any other application specific 
