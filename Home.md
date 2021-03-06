@@ -32,7 +32,7 @@ will grade you individually accordingly. Make sure to show how you
 contribute, post as much as possible (actual content as you design & 
 implement). 
 <p/>
-I am expecting you to prepare:
+I am expecting you to prepare:<br/>
 •  Documentation (A single unified document (Word or PDF), including 
 requirements document, diagrams, any other application specific 
 details you may need to include) 
