@@ -35,8 +35,8 @@ implement).
 I am expecting you to prepare:<br/>
 •  Documentation (A single unified document (Word or PDF), including 
 requirements document, diagrams, any other application specific 
-details you may need to include) 
-•  Implementation (Java project)
+details you may need to include) <br/>
+•  Implementation (Java project)<br/>
 Example projects:
 
     A Java game which can demonstrate the use of classes, 
